@@ -1,0 +1,70 @@
+═════════════════════════════════════════════════════════════
+  AI FOOTBALL CONTROL - WEB VERSION FOR PHONE & PC
+═════════════════════════════════════════════════════════════
+
+✅ YOUR SETUP IS READY!
+
+HOW TO USE:
+───────────────────────────────────────────────────────────
+
+METHOD 1: Quick Start (Easiest)
+────────────────────────────────
+1. Double-click: run_web.bat
+2. Wait for IP address to appear
+3. Open phone browser → Type the IP (like http://192.168.1.100:5000)
+4. Done! Control the game with your body movements
+
+METHOD 2: Manual Start
+──────────────────────
+1. Open Command Prompt
+2. Go to: cd C:\Users\Ishwor chaudhary\OneDrive\Desktop\AI_FOOTBALL_CONTROL\AI_FOOTBALL_CONTROL
+3. Type: python app.py
+4. Note the IP address shown
+5. On phone: Open browser → Type http://YOUR_IP:5000
+
+REQUIREMENTS:
+──────────────
+✓ PC & Phone on SAME WiFi network
+✓ Webcam connected to PC
+✓ Latest requirements installed (pip install -r requirements.txt)
+
+GAME CONTROLS:
+────────────────
+🎮 Move LEFT SHOULDER forward  =  MOVE LEFT (A key)
+🎮 Move RIGHT SHOULDER forward =  MOVE RIGHT (D key)
+🎮 Raise HIPS UP               =  SPRINT (SHIFT key)
+🎮 Raise LEFT LEG UP           =  KICK (SPACE key)
+
+IMPORTANT NOTES:
+────────────────
+• Both PC and phone MUST be on the same WiFi
+• If it doesn't work, check Windows Firewall settings
+• Make sure camera is not used by another app
+• For best results, have good lighting
+• Stand about 1-2 meters away from camera
+
+WHAT YOU WILL SEE:
+──────────────────
+✓ Live video from your PC camera on phone screen
+✓ Big text showing current gesture
+✓ Instructions on what body part to move
+✓ Real-time status ("POSE DETECTED" or "NO POSE")
+✓ Current keyboard command being sent
+
+TROUBLESHOOTING:
+─────────────────
+Q: Phone can't find the IP?
+A: Make sure both devices are on same WiFi. Also check:
+   - ipconfig command to get your actual IP
+
+Q: Video is black/not loading?
+A: - Refresh browser page
+   - Check if another app is using camera
+   - Make sure camera is plugged in
+
+Q: Gestures not detecting?
+A: Make sure you move slowly and deliberately. Face the camera!
+
+═════════════════════════════════════════════════════════════
+Ready to play? Start with: run_web.bat or python app.py
+═════════════════════════════════════════════════════════════
